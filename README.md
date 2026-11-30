@@ -184,3 +184,7 @@ Then leave it alone for a minute and read the log.
 ## You don't have to know
 You can use the brainstorming skill to figure out thogether how to build the self-imporving loops etc.
 It might not work the first try or the second but iteration is the key.
+
+## Agent Office
+
+We also build [Agent Office](https://agentofficehq.com): AI employees for every department.
